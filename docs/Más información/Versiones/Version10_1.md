@@ -1,6 +1,6 @@
 # Versión 10.1
 
-Se corrige la visualización de los paneles de salud y configuración con la skin SAT2025, y de las horas planificadas y trabajadas, incluidos los minutos, en el planificador y la agenda.
+Se corrige la visualización de los paneles con la skin SAT2025, la ubicación y el seguimiento GPS de los partes, y las horas planificadas y trabajadas en el planificador y la agenda.
 
 ## Correcciones
 
@@ -10,4 +10,5 @@ Se corrige la visualización de los paneles de salud y configuración con la ski
 
 ### Planificación de partes
 
-- **El planificador y la agenda muestran correctamente las horas planificadas y trabajadas, incluidos los minutos.** Los tiempos se presentan en horas y minutos, por ejemplo, 0:45 / 1:30 h. Así, los partes de menos de una hora y los que incluyen minutos se muestran correctamente.
+- **La ubicación de los partes se guarda correctamente y los mapas y enlaces de seguimiento GPS se muestran bien.** Al guardar una ubicación, se solicita seleccionar un punto y se muestra el que ya estaba guardado. Si no se puede guardar, aparece un mensaje con el error. Los mapas y los enlaces de seguimiento GPS muestran correctamente sus iconos y textos.
+- **El planificador y la agenda muestran correctamente las horas planificadas y trabajadas, incluidos los minutos.** Los tiempos se presentan en horas y minutos, por ejemplo, 0:45 / 1:30 h. Así se muestran correctamente tanto los partes de menos de una hora como los que incluyen minutos.
